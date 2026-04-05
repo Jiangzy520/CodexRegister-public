@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.swp
+.venv/
+venv/
+env/
+
+# 运行结果 / 敏感数据
+tokens/
+registered_accounts*.txt
+proxy_pool.json
+customer_setup.json
+.monitor_5000.pid
+monitor_web.log
+.register_task.pid
+.register_task_meta.json
+register_task.log
+node_ip_map.json
+ip_candidates_last.txt
+ip_rank_result_last.json
+
+# 本地敏感文件
+.env
+.env.*
+*.sqlite
+*.db
+*.bak
+
+# 系统
+.DS_Store
